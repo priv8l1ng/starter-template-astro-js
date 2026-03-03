@@ -1,17 +1,89 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
+import ThreeBackground from "../components/ThreeBackground.astro";
+import { buttonStyle, titleGradient } from "../styles/button.css";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout
+	title="Astro Starter | Tailwind + Vanilla Extract + Three.js + Anime.js"
+>
+	<ThreeBackground />
+
+	<main
+		class="min-h-screen flex flex-col items-center justify-center relative z-10 px-4"
+	>
+		<div class="max-w-3xl text-center" id="hero-content">
+			<div
+				class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/50 border border-slate-700 backdrop-blur-sm mb-8"
+			>
+				<span class="flex h-2 w-2 rounded-full bg-emerald-400"></span>
+				<span class="text-sm font-medium text-slate-300"
+					>Starter Template Siap Digunakan</span
+				>
+			</div>
+
+			<h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+				Bangun Masa Depan dengan <br />
+				<span class={titleGradient}>Astro Ecosystem</span>
+			</h1>
+
+			<p
+				class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed"
+			>
+				Template eksklusif yang memadukan performa luar biasa Astro,
+				utilitas cepat Tailwind CSS, styling type-safe Vanilla Extract,
+				serta estetika visual interaktif melalui Three.js & Anime.js.
+			</p>
+
+			<div
+				class="flex flex-col sm:flex-row items-center justify-center gap-4"
+			>
+				<button class={buttonStyle}> Mulai Eksplorasi </button>
+				<a
+					href="https://docs.astro.build"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="px-6 py-3 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-colors"
+				>
+					Baca Dokumentasi &rarr;
+				</a>
+			</div>
+
+			<!-- Tech Stack Badges -->
+			<div class="mt-16 flex flex-wrap justify-center gap-4 opacity-70">
+				<span
+					class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-md text-xs font-mono text-slate-300"
+					>@astrojs/tailwind</span
+				>
+				<span
+					class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-md text-xs font-mono text-slate-300"
+					>@vanilla-extract/css</span
+				>
+				<span
+					class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-md text-xs font-mono text-slate-300"
+					>three.js</span
+				>
+				<span
+					class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-md text-xs font-mono text-slate-300"
+					>animejs</span
+				>
+			</div>
+		</div>
+	</main>
+</Layout>
+
+<script>
+	import anime from "animejs";
+
+	// Animasi untuk konten hero
+	document.addEventListener("DOMContentLoaded", () => {
+		anime({
+			targets: "#hero-content > *",
+			translateY: [30, 0],
+			opacity: [0, 1],
+			duration: 1200,
+			delay: anime.stagger(150),
+			easing: "easeOutCubic",
+		});
+	});
+</script>

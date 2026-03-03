@@ -1,0 +1,29 @@
+$ astro build
+[2m19:28:41[22m [34m[@astrojs/node][39m Enabling sessions with filesystem storage
+[2m19:28:41[22m [34m[content][39m Syncing content
+[2m19:28:41[22m [34m[content][39m Synced content
+[2m19:28:42[22m [34m[types][39m Generated [2m744ms[22m
+[2m19:28:42[22m [34m[build][39m output: [34m"static"[39m
+[2m19:28:42[22m [34m[build][39m mode: [34m"server"[39m
+[2m19:28:42[22m [34m[build][39m directory: [34mE:\wamp64\www\kerjaan\astro-starter\dist\[39m
+[2m19:28:42[22m [34m[build][39m adapter: [32m@astrojs/node[39m
+[2m19:28:42[22m [34m[build][39m Collecting build info...
+[2m19:28:42[22m [34m[build][39m [32m✓ Completed in 763ms.[39m
+[2m19:28:42[22m [34m[build][39m Building server entrypoints...
+[2m19:28:43[22m [34m[vite][39m [32m✓ built in 1.50s[39m
+[2m19:28:43[22m [34m[build][39m [32m✓ Completed in 1.61s.[39m
+
+[42m[30m building client (vite) [39m[49m
+[2m19:28:43[22m [34m[vite][39m transforming...
+[2m19:28:43[22m [34m[vite][39m [32m✓[39m 2 modules transformed.
+[31m[1m19:28:43[22m [ERROR] [vite][39m [31m✗[39m Build failed in 10ms
+[commonjs--resolver] Missing "./lib/anime.es.js" specifier in "animejs" package
+  [1mLocation:[22m
+    [4mE:\wamp64\www\kerjaan\astro-starter\node_modules\vite\dist\node\chunks\dep-D4NMHUTW.js:12200:25[24m
+  [1mStack trace:[22m
+[2m    at e (file:///E:/wamp64/www/kerjaan/astro-starter/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:12200:25)
+    at o (file:///E:/wamp64/www/kerjaan/astro-starter/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:12200:1293)
+    at resolveDeepImport (file:///E:/wamp64/www/kerjaan/astro-starter/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:16230:25)
+    at Object.resolveId (file:///E:/wamp64/www/kerjaan/astro-starter/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:15831:19)
+    at file:///E:/wamp64/www/kerjaan/astro-starter/node_modules/rollup/dist/es/shared/node-entry.js:22571:40[22m
+error: script "build" exited with code 1
